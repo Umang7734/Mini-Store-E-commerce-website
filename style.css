@@ -1,0 +1,915 @@
+@import url("https://fonts.googleapis.com/css2?family=Aguafina+Script&family=Allison&family=Allura&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Playwrite+AU+QLD:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* HEADER */
+.header {
+  width: 100%;
+  position: fixed;
+  background: white;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+  z-index: 999;
+}
+
+.header__container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 34px;
+}
+
+.header__logo span {
+  color: #888;
+}
+
+/* NAV */
+.header__list {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.header__link {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-decoration: none;
+  color: #555;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.header__link:hover {
+  color: #4b5edc;
+}
+
+/* ICONS */
+.header__icons {
+  display: flex;
+  gap: 15px;
+}
+
+.header__icon {
+  cursor: pointer;
+  font-size: 22px;
+}
+
+/* Hamburger Menu Styles - HIDDEN ON DESKTOP */
+.hamburger {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+  margin-left: auto;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 3px;
+  background: #333;
+  transition: 0.3s;
+  transform-origin: center;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(8px, 8px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* EXPLICIT DESKTOP HIDE */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+  }
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/*----------------- Hero Section------------- */
+
+.hero {
+  position: relative;
+  background: #ecedf0;
+  padding-top: 120px; /* Account for fixed header */
+  padding-bottom: 60px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero__container {
+  display: flex;
+}
+.hero__container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center; /* vertical center */
+  justify-content: space-between; /* left-right gap */
+  gap: 40px; /* extra spacing */
+}
+
+.hero__content {
+  flex: 1; /* equal space */
+}
+.hero__image {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* image center */
+}
+
+.hero__image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero__title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  text-decoration: none;
+  color: black;
+  font-size: 65px;
+}
+
+.hero__btn-Content {
+  margin-top: 30px;
+}
+.hero__btn {
+  font-family: "Poppins", sans-serif;
+  padding: 15px 55px;
+  background: rgba(14, 13, 13, 0.995);
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  text-decoration: none;
+  color: white;
+}
+
+.hero__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%); /* perfect vertical center */
+  font-size: 85px;
+  color: #ccc;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.3s;
+}
+/* Left Arrow */
+.hero__arrow--left {
+  left: 30px;
+}
+
+/* Right Arrow */
+.hero__arrow--right {
+  right: 30px;
+}
+
+/* Hover Effect */
+.hero__arrow:hover {
+  color: hsl(219, 80%, 64%);
+}
+
+/*---------------- Service Section------------------- */
+.Service {
+  padding: 90px;
+  text-align: center;
+}
+
+.Service-container {
+  width: 100%;
+  margin: auto;
+}
+
+.Service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.Service-card {
+  padding: 50px;
+}
+
+.Service-card i {
+  font-size: 2rem;
+  color: #72aec8;
+}
+.Service-card h3 {
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+}
+.Service-card p {
+  margin-top: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  color: lightslategray;
+}
+
+/*------------- Mobile-product_section------------ */
+.Mobile-product {
+  padding: 90px;
+  text-align: center;
+}
+
+.Mobile-product-container {
+  width: 100%;
+  margin: auto;
+}
+
+.text-flex {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-flex h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.text-flex span {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+.Mobile-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+.Mobile-product-card img {
+  object-fit: cover;
+  width: 100%;
+}
+
+.info-flex {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info-flex h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+.info-flex span {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: rgb(62, 195, 239);
+}
+
+.Smart-watches {
+  padding: 90px;
+  text-align: center;
+}
+
+.Smart-watches-container {
+  width: 100%;
+  margin: auto;
+}
+
+.Smart-watches-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.Smart-watches-card img {
+  object-fit: cover;
+  width: 100%;
+}
+
+/* <!------------- Yearly Sale Section---------- --> */
+
+.yearly-sale {
+  padding: 90px;
+  background: #edf1f3;
+}
+
+.yearly-sale-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.yearly__image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.yearly__image img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.yearly-sale-content {
+  width: 100%;
+  flex: 1;
+  gap: 40px;
+}
+
+.yearly-btn-content {
+  margin-top: 40px;
+}
+
+.yearly-sale-content span {
+  font-size: 2rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+}
+
+.yearly-sale-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 65px;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.yearly-btn {
+  padding: 15px 40px;
+  background: black;
+  text-decoration: none;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/*-------- Latest Posts Section------------ */
+
+.Latest-Posts {
+  padding: 90px;
+  text-align: center;
+}
+.Latest-Posts-container {
+  width: 100%;
+  margin: auto;
+}
+.Latest-Posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.Latest-Posts-card img {
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+.Latest-Posts-card {
+  padding: 20px 20px;
+}
+
+.Latest-Posts-card span {
+  font-family: "Poppins", sans-serif;
+  color: #888;
+}
+
+.Latest-Posts-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+}
+
+/*----------- Review-section-------------- */
+
+.Review-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.ri-double-quotes-l {
+  font-size: 6rem;
+  color: gray;
+}
+.Review-section-container {
+  width: 100%;
+  margin: auto;
+}
+
+.Review-content {
+  padding: 20px 60px;
+}
+
+.Review-content p {
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  font-weight: 200;
+}
+
+.ratings {
+  margin-bottom: 10px;
+}
+
+.ratings i {
+  color: #888;
+  font-size: 2rem;
+}
+.ratings i:hover {
+  color: #72aec8;
+}
+.Review-content span {
+  margin-bottom: 10px;
+  font-family: "Poppins", sans-serif;
+  color: #555;
+}
+
+/* <!------------- Subscribe-section------------ --> */
+
+.subscribe {
+  background: linear-gradient(90deg, #1f252b, #2b3238);
+  padding: 90px;
+}
+
+.subscribe__container {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* LEFT */
+.subscribe__content {
+  color: #fff;
+}
+
+.subscribe__title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subscribe__text {
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  color: #ccc;
+}
+
+/* RIGHT */
+.subscribe__form {
+  display: flex;
+  gap: 10px;
+  width: 450px;
+}
+
+/* Input */
+.subscribe__input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+}
+
+.subscribe__input::placeholder {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+
+/* Button */
+.subscribe__btn {
+  padding: 12px 20px;
+  border: none;
+  background: #7fa6b8;
+  color: #fff;
+  cursor: pointer;
+}
+
+.subscribe__btn {
+  padding: 12px 20px;
+  font-family: "Poppins", sans-serif;
+  border: none;
+  background: #7fa6b8;
+  color: #fff;
+  font-size: 16px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe__btn:hover {
+  background: #5f8fa3;
+}
+
+/* <!----------- Shop Our Insta section---------- --> */
+
+.Shop-Our-Insta {
+  padding: 90px;
+  text-align: center;
+}
+
+.Shop-Our-Insta h2 {
+  margin-bottom: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.Shop-Our-Insta-container {
+  width: 100%;
+  margin: auto;
+}
+
+.Shop-Our-Insta-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.Shop-Our-Insta-card img {
+  width: 100%;
+}
+
+.Shop-img {
+  width: 450px;
+  height: auto;
+}
+
+/* footer-section */
+
+.footer {
+  background: #f5f5f5;
+  padding: 60px 0 20px;
+  color: #555;
+}
+
+.footer__container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* Logo */
+.footer__logo {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.footer__logo span {
+  color: #0d0c0c;
+}
+
+.footer__text {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+/* Titles */
+.footer__title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+/* Links */
+.footer__list {
+  list-style: none;
+}
+
+.footer__list li {
+  margin-bottom: 8px;
+}
+
+.footer__list a {
+  font-family: "Poppins", sans-serif;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer__list a:hover {
+  color: #000;
+}
+
+/* Social */
+.footer__social {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.footer__social i {
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+}
+
+/* Contact */
+.footer__email,
+.footer__phone {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Bottom */
+.footer__bottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Hamburger active overlay */
+body.menu-open {
+  overflow: hidden;
+}
+
+.header__nav.active {
+  transform: translateX(0);
+}
+
+/* Responsive Design - Comprehensive Media Queries */
+
+/* Large Tablet & Small Desktop */
+@media (max-width: 1200px) {
+  .Service-grid,
+  .Mobile-product-grid,
+  .Smart-watches-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+
+  .Shop-Our-Insta-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .header__container,
+  .hero__container,
+  .Service-container,
+  .Mobile-product-container,
+  .Smart-watches-container,
+  .yearly-sale-container,
+  .Latest-Posts-container,
+  .Shop-Our-Insta-container,
+  .footer__container {
+    width: 95%;
+  }
+
+  .hero {
+    padding: 120px 40px 60px;
+  }
+
+  .Service,
+  .Mobile-product,
+  .Smart-watches,
+  .yearly-sale,
+  .Latest-Posts,
+  .Shop-Our-Insta,
+  .subscribe {
+    padding: 60px 40px;
+  }
+
+  .hero__title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  /* Stack hero vertically */
+  .hero__container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero__content {
+    order: 1;
+  }
+
+  .hero__image {
+    order: 2;
+    max-width: 90vw;
+  }
+}
+
+/* Mobile Large (Portrait Tablet) */
+@media (max-width: 768px) {
+  @media (max-width: 768px) {
+    .header__container {
+      justify-content: space-between;
+    }
+
+    .header__logo {
+      z-index: 1002;
+    }
+  }
+
+  .hamburger {
+    display: flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+
+  .header {
+    z-index: 10000 !important;
+  }
+
+  .header__right {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 80%;
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
+    transition: right 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .header__right.active {
+    right: 0 !important;
+  }
+
+  .header__right .header__list {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  .header__right .header__link {
+    font-size: 1.4rem !important;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    text-align: center;
+  }
+
+  .header__list {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .header__item {
+    width: 100%;
+  }
+
+  .header__link {
+    font-size: clamp(1.1rem, 4vw, 1.4rem);
+    padding: 10px 0;
+    display: block;
+  }
+
+  .header__icons {
+    margin-top: 20px;
+    order: 3;
+  }
+
+  .Service-grid,
+  .Latest-Posts-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .Mobile-product-grid,
+  .Smart-watches-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer__container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .yearly-sale-container,
+  .subscribe__container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .hero {
+    padding-top: 140px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .hero__container {
+    flex-direction: column !important;
+    gap: 2rem !important;
+  }
+
+  .hero__arrow {
+    display: none !important;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .header__container,
+  .hero__container {
+    width: 98%;
+    padding: 0 10px;
+  }
+
+  .hero,
+  .Service,
+  .Mobile-product,
+  .Smart-watches,
+  .yearly-sale,
+  .Latest-Posts,
+  .Review-section,
+  .subscribe,
+  .Shop-Our-Insta,
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .Service-grid,
+  .Mobile-product-grid,
+  .Smart-watches-grid,
+  .Latest-Posts-grid,
+  .Shop-Our-Insta-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .Service-card {
+    padding: 30px 20px;
+  }
+
+  .footer__container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .Review-content {
+    padding: 20px 20px;
+  }
+
+  .Review-content p {
+    font-size: 1.3rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .hero__btn {
+    padding: 12px 40px;
+    font-size: 1rem;
+  }
+
+  /* Hide non-essential on very small screens */
+  .text-flex span {
+    display: none;
+  }
+}

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniStore|e-commerce</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <!-- Logo -->
+        <div class="header__logo">MiniStore<span>.</span></div>
+
+        <!-- Hamburger Button -->
+        <button class="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Right side: Nav + Icons -->
+        <div class="header__right">
+          <!-- Menu -->
+          <nav class="header__nav">
+            <ul class="header__list">
+              <li class="header__item">
+                <a href="#home" class="header__link">HOME</a>
+              </li>
+              <li class="header__item">
+                <a href="#services" class="header__link">SERVICES</a>
+              </li>
+              <li class="header__item">
+                <a href="#products" class="header__link">PRODUCTS</a>
+              </li>
+              <li class="header__item">
+                <a href="#watches" class="header__link">WATCHES</a>
+              </li>
+              <li class="header__item">
+                <a href="#sale" class="header__link">SALE</a>
+              </li>
+              <li class="header__item">
+                <a href="#blog" class="header__link">BLOG</a>
+              </li>
+              <li class="header__item">
+                <a href="#pages" class="header__link">PAGES</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Right Icons -->
+          <div class="header__icons">
+            <span class="header__icon">
+              <i class="ri-search-line"></i>
+            </span>
+            <span class="header__icon">
+              <i class="ri-user-fill"></i>
+            </span>
+            <span class="header__icon">
+              <i class="ri-shopping-cart-2-fill"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION (same as before) -->
+    <section class="hero" id="home">
+      <div class="hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            YOUR PRODUCTS <br />
+            ARE GREAT.
+          </h1>
+          <div class="hero__btn-Content">
+            <a href="#" class="hero__btn">SHOP PRODUCT</a>
+          </div>
+        </div>
+
+        <div class="hero__image">
+          <img src="./images/banner-image.png" alt="watch" />
+        </div>
+
+        <div class="hero__arrow hero__arrow--left">&#10094;</div>
+        <div class="hero__arrow hero__arrow--right">&#10095;</div>
+      </div>
+    </section>
+
+    <!-------------- Services-Section------------ -->
+
+    <section class="Service" id="services">
+      <div class="Service-container">
+        <div class="Service-grid">
+          <div class="Service-card">
+            <i class="ri-shopping-cart-line"></i>
+            <h3>Free delivery</h3>
+            <p>Consectetur adipi elit lorem ipsum dolor sit amet.</p>
+          </div>
+          <div class="Service-card">
+            <i class="ri-award-line"></i>
+            <h3>Quality guarantee</h3>
+            <p>Dolor sit amet orem ipsu mcons ectetur adipi elit.</p>
+          </div>
+          <div class="Service-card">
+            <i class="ri-price-tag-3-line"></i>
+            <h3>Daily offers</h3>
+            <p>Amet consectetur adipi elit loreme ipsum dolor sit.</p>
+          </div>
+          <div class="Service-card">
+            <i class="ri-shield-cross-line"></i>
+            <h3>100% secure payment</h3>
+            <p>Rem Lopsum dolor sit amet, consectetur adipi elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile-Products-Section -->
+
+    <section class="Mobile-product">
+      <div class="Mobile-product-container">
+        <div class="text-flex">
+          <h2>MOBILE PRODUCTS</h2>
+          <span>GO TO SHOP</span>
+        </div>
+        <div class="Mobile-product-grid">
+          <div class="Mobile-product-card">
+            <img src="./images/product-item1.jpg" alt="" />
+            <div class="info-flex">
+              <h2>IPHONE 10</h2>
+              <span>$980</span>
+            </div>
+          </div>
+          <div class="Mobile-product-card">
+            <img src="./images/product-item2.jpg" alt="" />
+            <div class="info-flex">
+              <h2>IPHONE 11</h2>
+              <span>$1100</span>
+            </div>
+          </div>
+          <div class="Mobile-product-card">
+            <img src="./images/product-item3.jpg" alt="" />
+            <div class="info-flex">
+              <h2>IPHONE 8</h2>
+              <span>$780</span>
+            </div>
+          </div>
+          <div class="Mobile-product-card">
+            <img src="./images/product-item4.jpg" alt="" />
+            <div class="info-flex">
+              <h2>IPHONE 13</h2>
+              <span>$1500</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------ Watch-Section---------- -->
+
+    <section class="Smart-watches" id="watches">
+      <div class="Smart-watches-container">
+        <div class="text-flex">
+          <h2>SMART WATCHES</h2>
+          <span>GO TO SHOP</span>
+        </div>
+        <div class="Smart-watches-grid">
+          <div class="Smart-watches-card">
+            <img src="./images/product-item6.jpg" alt="" />
+            <div class="info-flex">
+              <h2>PINK WATCH</h2>
+              <span>$870</span>
+            </div>
+          </div>
+          <div class="Smart-watches-card">
+            <img src="./images/product-item7.jpg" alt="" />
+            <div class="info-flex">
+              <h2>HEAVY WATCH</h2>
+              <span>$680</span>
+            </div>
+          </div>
+          <div class="Smart-watches-card">
+            <img src="./images/product-item8.jpg" alt="" />
+            <div class="info-flex">
+              <h2>SPOTTED WATCH</h2>
+              <span>$750</span>
+            </div>
+          </div>
+          <div class="Smart-watches-card">
+            <img src="./images/product-item9.jpg" alt="" />
+            <div class="info-flex">
+              <h2>BLACK WATCH</h2>
+              <span>$650</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!------------- Yearly Sale Section---------- -->
+
+    <section class="yearly-sale" id="sale">
+      <div class="yearly-sale-container">
+        <div class="yearly-sale-content">
+          <span>10%off</span>
+          <h1>NEW YEAR SALE</h1>
+          <div class="yearly-btn-content">
+            <a href="#" class="yearly-btn">SHOP SALE</a>
+          </div>
+        </div>
+        <div class="yearly__image">
+          <img src="./images/single-image1.png" alt="watch" />
+        </div>
+      </div>
+    </section>
+    <!------------- Latest Post Section----------- -->
+    <section class="Latest-Posts">
+      <div class="Latest-Posts-container">
+        <div class="text-flex">
+          <h2>LATEST POSTS</h2>
+          <span>READ BLOG</span>
+        </div>
+        <div class="Latest-Posts-grid">
+          <div class="Latest-Posts-card">
+            <img src="./images/post-item1.jpg" alt="" />
+            <span>FEB22,2023-GADGETS</span>
+            <h3>GET SOME COOL GADGETS IN 2023</h3>
+          </div>
+          <div class="Latest-Posts-card">
+            <img src="./images/post-item2.jpg" alt="" />
+            <span>FEB22,2023-TECHNOLOGY</span>
+            <h3>TECHNOLOGY HACK YOU WON'T GET</h3>
+          </div>
+          <div class="Latest-Posts-card">
+            <img src="./images/post-item3.jpg" alt="" />
+            <span>FEB22,2023-CAMERA</span>
+            <h3>TOP 10 SMALL CAMERA IN THE WORLD</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------- Review-section------------ -->
+
+    <section class="Review-section" id="blog">
+      <i class="ri-double-quotes-l"></i>
+      <div class="Review-section-container">
+        <div class="Review-content">
+          <p>
+            "Tempus oncu enim pellen tesque este pretium in neque, ekit morbi
+            sagittis lorem habi mattis Pellen tesque pretium feugiat vel morbi
+            suspen dise sagittis lorem habi tasse morbi."
+          </p>
+          <div class="ratings">
+            <i class="ri-star-line"></i>
+            <i class="ri-star-line"></i>
+            <i class="ri-star-line"></i>
+            <i class="ri-star-line"></i>
+            <i class="ri-star-line"></i>
+          </div>
+          <span>EMMA CHAMBERLIN</span>
+        </div>
+      </div>
+    </section>
+
+    <!------------- Subscribe-section------------ -->
+
+    <section class="subscribe">
+      <div class="subscribe__container">
+        <!-- Left Content -->
+        <div class="subscribe__content">
+          <h2 class="subscribe__title">SUBSCRIBE US NOW</h2>
+          <p class="subscribe__text">
+            Get latest news, updates and deals directly mailed to your inbox.
+          </p>
+        </div>
+
+        <!-- Right Form -->
+        <div class="subscribe__form">
+          <input
+            type="email"
+            class="subscribe__input"
+            placeholder="Your email address here"
+          />
+          <button class="subscribe__btn">SUBSCRIBE</button>
+        </div>
+      </div>
+    </section>
+
+    <!----------- Shop Our Insta section---------- -->
+
+    <section class="Shop-Our-Insta">
+      <h2>SHOP OUR INSTA</h2>
+      <div class="Shop-Our-Insta-container">
+        <div class="Shop-Our-Insta-grid">
+          <div class="Shop-Our-Insta-card">
+            <img src="./images/product-item1.jpg" alt="" />
+          </div>
+          <div class="Shop-Our-Insta-card">
+            <img src="./images/product-item7.jpg" alt="" />
+          </div>
+          <div class="Shop-Our-Insta-card">
+            <img src="./images/product-item2.jpg" alt="" class="Shop-img" />
+          </div>
+          <div class="Shop-Our-Insta-card">
+            <img src="./images/product-item3.jpg" alt="" class="Shop-img" />
+          </div>
+          <div class="Shop-Our-Insta-card">
+            <img src="./images/product-item6.jpg" alt="" class="Shop-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer-section -->
+    <footer class="footer">
+      <div class="footer__container">
+        <!-- Column 1 -->
+        <div class="footer__col footer__col--about">
+          <h2 class="footer__logo">MiniStore<span>.</span></h2>
+          <p class="footer__text">
+            Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit.
+            Gravida massa volutpat aenean odio erat nullam fringilla.
+          </p>
+
+          <div class="footer__social">
+            <i class="ri-facebook-fill"></i>
+            <i class="ri-instagram-fill"></i>
+            <i class="ri-twitter-fill"></i>
+            <i class="ri-likedin-fill"></i>
+            <i class="ri-youtube-fill"></i>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer__col">
+          <h3 class="footer__title">QUICK LINKS</h3>
+          <ul class="footer__list">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SHOP</a></li>
+            <li><a href="#">BLOGS</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer__col">
+          <h3 class="footer__title">HELP & INFO HELP</h3>
+          <ul class="footer__list">
+            <li><a href="#">TRACK YOUR ORDER</a></li>
+            <li><a href="#">RETURNS POLICIES</a></li>
+            <li><a href="#">SHIPPING + DELIVERY</a></li>
+            <li><a href="#">CONTACT US</a></li>
+            <li><a href="#">FAQS</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer__col">
+          <h3 class="footer__title">CONTACT US</h3>
+          <p class="footer__text">Do you have any queries or suggestions?</p>
+          <p class="footer__email">yourinfo@gmail.com</p>
+          <p class="footer__text">If you need support? Just give us a call.</p>
+          <p class="footer__phone">+55 111 222 333 44</p>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer__bottom">
+        <p>© Copyright 2023 MiniStore. Design by Umang Dantani.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
